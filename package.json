@@ -1,0 +1,31 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "A copy of https://classic.minecraft.net/ (or at least as much as I could). - Minecraft 1.3 - Minecraft 1.5.2 - Minecraft 1.8.8",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/12Matt3r/Minecraft.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/12Matt3r/Minecraft/issues"
+  },
+  "homepage": "https://github.com/12Matt3r/Minecraft#readme",
+  "devDependencies": {
+    "eslint": "^9.35.0",
+    "prettier": "^3.6.2",
+    "vite": "^7.1.5"
+  }
+}
